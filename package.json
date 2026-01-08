@@ -1,0 +1,25 @@
+{
+  "name": "quick-notes-extension",
+  "version": "1.0.0",
+  "description": "",
+  "main": "background.js",
+  "scripts": {
+    "build": "esbuild sidepanel.tsx --bundle --format=esm --target=chrome120 --minify --outfile=sidepanel.js && esbuild background.ts --bundle --format=iife --target=chrome120 --minify --outfile=background.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.32",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "esbuild": "^0.27.2",
+    "typescript": "^5.9.3"
+  }
+}

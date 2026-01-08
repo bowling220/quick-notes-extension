@@ -1,0 +1,19 @@
+{
+  "name": "Quick Notes",
+  "description": "Take quick notes in a side panel.",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "Open Quick Notes"
+  },
+  "permissions": ["sidePanel", "storage", "tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
